@@ -1,4 +1,4 @@
-public class IfElseIfExample {
+public class ifelseifExample {
     public static void main(String[] args) {
         int marks = 75;
         if (marks >= 90) {
